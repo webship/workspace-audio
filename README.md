@@ -1,17 +1,23 @@
 # @webship.co/workspace-audio
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-audio) · [GitHub](https://github.com/webship/workspace-audio) · [Issues](https://github.com/webship/workspace-audio/issues) · [Releases](https://github.com/webship/workspace-audio/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/audio) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 The **Audio** workspace of the [Webship Workspace](https://github.com/webship/workspace) dashboard:
 the `audio/` folder (type `media`), its settings file (`core/config/workspace.audio.settings.yml`),
 its commands and its docs, as a plugin.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-audio
+bash core/scripts/plugins.sh --require @webship.co/workspace-audio
 bash core/scripts/plugins.sh --activate audio --with-needs     # puts `audio` on the workspaces list of settings.yml
 bash core/scripts/plugins.sh --install audio      # the folder, its settings file (once), its commands, its docs (once)
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require audio --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The settings file and the docs are placed once and never overwritten: they hold what you put there.
 `--deactivate` takes the workspace off the list; the folder and its content stay.
